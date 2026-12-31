@@ -1,5 +1,7 @@
 # Launch listing prep
 
+[简体中文 · 中英文示例与本地检查](README.zh-CN.md)
+
 Turn a public app description into a short, checkable listing with your coding assistant. This [Agent Skill](https://agentskills.io/specification) is published on behalf of Rocket Sloth for builders using [Rocket Sloth Launch](https://rocketsloth.ai/launch).
 
 A useful listing shows someone what they can try. For example, “JSON tools for developers” leaves the first step unclear. “Turn two JSON samples into a field-by-field change list” gives readers a test they can run.
