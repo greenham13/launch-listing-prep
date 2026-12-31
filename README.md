@@ -13,6 +13,10 @@ DO_NOT_TRACK=1 npx skills@1.13.1 add greenham13/launch-listing-prep --list
 DO_NOT_TRACK=1 npx skills@1.13.1 add greenham13/launch-listing-prep --skill launch-listing-prep -a codex
 ```
 
+For your own project, try this prompt with public details:
+
+> I want to submit my vibe-coded app to Rocket Sloth Launch. Use launch-listing-prep to draft the listing. Ask for the public URL, the audience and one thing a visitor can try. Leave my contact details out.
+
 Example prompt for a fictional app:
 
 > Use launch-listing-prep. I built Diff Cards in Cursor. API maintainers paste two JSON responses and see which fields were added, removed or changed. They can copy the list into release notes. Use https://example.org/diff-cards for this exercise. Draft only.

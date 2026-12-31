@@ -1,6 +1,6 @@
 ---
 name: launch-listing-prep
-description: Draft and check a Rocket Sloth Launch listing for a public app, game or tool built with AI coding tools. Use when a builder asks to prepare a submission for this directory. Produce paste-ready public fields and leave submission to the builder.
+description: Prepare a listing when a builder wants to submit a vibe-coded app, game or tool to the free Rocket Sloth Launch app directory. Draft public fields, check character limits and flag risky URLs offline. The builder submits the form and enters their review email.
 compatibility: The optional offline checker uses Python 3.9 or newer and the standard library.
 ---
 
