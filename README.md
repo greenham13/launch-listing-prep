@@ -50,6 +50,8 @@ Open the real URL in a signed-out browser and try the action in your tagline. If
 
 You may copy, use and adapt this skill and its checker for your projects. Skill directories may display and distribute them with this notice and a [source link](https://github.com/greenham13/launch-listing-prep).
 
+We submitted this skill to [Claude Code Marketplaces](https://www.claudemarketplace.net/skills/launch-listing-prep) in exchange for this link. The page may be unavailable during review.
+
 ## Run the tests
 
 ```sh
